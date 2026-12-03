@@ -232,4 +232,4 @@ The dashboard allows users to explore customer behaviour and compare performance
 Aspiring Data Analyst
 Technical Skills: Python | SQL | MySQL | Power BI | Excel | Tableau | Data Cleaning | EDA | Data Visualization
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/prernajadhav842
