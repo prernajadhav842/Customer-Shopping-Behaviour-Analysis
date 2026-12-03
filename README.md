@@ -1,24 +1,24 @@
-🛍️ Customer Shopping Behaviour Analysis
+# **🛍️ Customer Shopping Behaviour Analysis**
 
-1. Project Overview
+ ### **1. Project Overview**
 
 This project focuses on analyzing customer shopping behaviour using 3,900 purchase records to understand customer preferences, spending patterns, and purchasing decisions.
 The objective is to transform raw customer data into meaningful business insights through data cleaning, exploratory data analysis (EDA), SQL querying, and interactive dashboard development.
 The project follows an end-to-end data analytics workflow using Python, MySQL, and Power BI to support data-driven business decisions.
 
-Tools & Technologies:
+###**Tools & Technologies:**
 
-  Python (Pandas, NumPy, Matplotlib, Seaborn)
+    Python (Pandas, NumPy, Matplotlib, Seaborn)
+  
+    MySQL Server & MySQL Workbench
+    
+    SQL
+    
+    Power BI
+    
+    SQLAlchemy & PyMySQL
 
-  MySQL Server & MySQL Workbench
-  
-  SQL
-  
-  Power BI
-  
-  SQLAlchemy & PyMySQL
-
-2. Dataset Summary
+**2. Dataset Summary**
   The dataset used in this project is customer_shopping_behavior.csv.
   Dataset Details:
   Total Records: 3,900
