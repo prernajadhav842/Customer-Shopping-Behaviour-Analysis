@@ -150,48 +150,74 @@ The dashboard allows users to explore customer behaviour and compare performance
     -Generated actionable business recommendations based on customer shopping behaviour.
 
 ### **9. Project Structure**
+
   Customer-Shopping-Behaviour-Analysis/
   │
+
   ├── Dataset/
+  
   │   └── customer_shopping_behavior.csv
+  
   │
+  
   ├── Python/
+  
   │   └── Customer_Shopping_Behaviour.ipynb
+  
   │
+  
   ├── SQL/
+  
   │    └── Customer_Analysis.sql
+  
   │
+  
   ├── PowerBI/
+  
   │   └── Customer_Behaviour_Dashboard.pbix
+  
   │
+  
   ├── Screenshots/
+  
   │   └── Dashboard.png
+  
   │
+  
   ├── Reports/
+  
   │   └── Customer_Shopping_Behaviour_Report.pdf
+  
   │
+  
   └── README.md
 
 ### **10. How to Run the Project**
+
 **Step 1: Clone the Repository**
   -git clone https://github.com/your-username/Customer-Shopping-Behaviour-Analysis.git
+
 **Step 2: Install Required Python Libraries**
   -pip install pandas numpy matplotlib seaborn sqlalchemy pymysql jupyter
+  
 **Step 3: Run Python Notebook**
   -Open the Python notebook using Jupyter Notebook.
   -Load customer_shopping_behavior.csv.
   -Execute the data cleaning and EDA steps.
   -Complete feature engineering.
+
 **Step 4: Configure MySQL**
   -Start MySQL Server.
   -Open MySQL Workbench.
   -Create the database customer_behavior.
   -Configure the Python connection using your own MySQL credentials.
   Execute the Python code to upload the cleaned dataset into the customer table.
+
 **Step 5: Execute SQL Queries**
   -Open the SQL file in MySQL Workbench.
   -Connect to the customer_behavior database.
   -Execute the queries to reproduce the business analysis.
+
  **Step 6: Open Power BI Dashboard**
   -Open the .pbix file using Power BI Desktop.
   -Configure or refresh the data connection if required.
