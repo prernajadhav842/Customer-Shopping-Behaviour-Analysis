@@ -140,56 +140,38 @@ The dashboard allows users to explore customer behaviour and compare performance
 
 ### **8. Key Results and Insights**
   The project successfully demonstrates an end-to-end data analytics workflow.
+  
   **Key Outcomes:**
-    -Analyzed 3,900 customer purchase records.
-    -Identified and handled 37 missing review ratings using category-wise median imputation.
-    -Created meaningful features for age segmentation and purchase frequency.
-    -Successfully integrated Python with MySQL.
-    -Executed 10 SQL business analysis queries.
-    -Developed an interactive Power BI dashboard.
-    -Generated actionable business recommendations based on customer shopping behaviour.
+    - Analyzed 3,900 customer purchase records.
+    - Identified and handled 37 missing review ratings using category-wise median imputation.
+    - Created meaningful features for age segmentation and purchase frequency.
+    - Successfully integrated Python with MySQL.
+    - Executed 10 SQL business analysis queries.
+    - Developed an interactive Power BI dashboard.
+    - Generated actionable business recommendations based on customer shopping behaviour.
 
 ### **9. Project Structure**
 
   Customer-Shopping-Behaviour-Analysis/
   │
-
-  ├── Dataset/
-  
+  ├── Dataset/  
   │   └── customer_shopping_behavior.csv
-  
   │
-  
   ├── Python/
-  
   │   └── Customer_Shopping_Behaviour.ipynb
-  
   │
-  
   ├── SQL/
-  
   │    └── Customer_Analysis.sql
-  
   │
-  
   ├── PowerBI/
-  
   │   └── Customer_Behaviour_Dashboard.pbix
-  
   │
-  
   ├── Screenshots/
-  
   │   └── Dashboard.png
-  
   │
-  
   ├── Reports/
-  
   │   └── Customer_Shopping_Behaviour_Report.pdf
-  
   │
-  
   └── README.md
 
 ### **10. How to Run the Project**
