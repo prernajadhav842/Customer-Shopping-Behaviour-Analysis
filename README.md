@@ -142,6 +142,7 @@ The dashboard allows users to explore customer behaviour and compare performance
   The project successfully demonstrates an end-to-end data analytics workflow.
   
   **Key Outcomes:**
+  
     - Analyzed 3,900 customer purchase records.
     - Identified and handled 37 missing review ratings using category-wise median imputation.
     - Created meaningful features for age segmentation and purchase frequency.
@@ -154,23 +155,30 @@ The dashboard allows users to explore customer behaviour and compare performance
 
   Customer-Shopping-Behaviour-Analysis/
   │
+  
   ├── Dataset/  
   │   └── customer_shopping_behavior.csv
   │
+  
   ├── Python/
   │   └── Customer_Shopping_Behaviour.ipynb
   │
+  
   ├── SQL/
   │    └── Customer_Analysis.sql
   │
+  
   ├── PowerBI/
   │   └── Customer_Behaviour_Dashboard.pbix
   │
+  
   ├── Screenshots/
   │   └── Dashboard.png
   │
+  
   ├── Reports/
   │   └── Customer_Shopping_Behaviour_Report.pdf
+  
   │
   └── README.md
 
