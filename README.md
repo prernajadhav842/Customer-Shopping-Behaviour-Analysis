@@ -46,35 +46,57 @@ During initial inspection, 37 missing values were identified in the Review Ratin
 
 ### **3. Data Cleaning and Exploratory Data Analysis using Python**
 Python and Pandas were used to inspect, clean, and prepare the dataset for analysis.
+
 **Data Loading & Exploration:**
+
   Imported the dataset using Pandas.
+  
   Examined the first few records using head().
+  
   Checked column names, data types, and non-null values using info().
+  
   Analyzed statistical summaries using describe().
+
 **Data Cleaning:**
+
   Identified 37 missing values in the Review Rating column.
+  
   Applied category-wise median imputation to handle missing review ratings.
+  
   Standardized column names using snake_case.
+  
   Removed the redundant promo_code_used column because its values were identical to discount_applied.
+
 **Feature Engineering:**
+
 Created two new features to improve the analysis:
+
   **Age Group: Segmented customers into four groups:**
+  
         Young Adult
+        
         Adult
+        
         Middle-aged
+        
         Senior
+  
   Purchase Frequency in Days: Converted text-based purchase frequencies into numerical day intervals for easier analysis.
+
 After cleaning, the dataset was checked again to confirm that no missing values remained.
 
 ### **4. Database Integration using Python and MySQL**
+
 After completing data cleaning and feature engineering, the prepared dataset was transferred from Python to MySQL.
+
   **Key Activities:**
-    Created a MySQL database named customer_behavior.
-    Connected Python to MySQL using SQLAlchemy and PyMySQL.
-    Used Pandas to_sql() to upload the cleaned dataset.
-    Stored the data in a table named customer.
-    Verified successful data insertion by retrieving the first five records.
-    This integration made the cleaned dataset available for further SQL analysis.
+  
+    - Created a MySQL database named customer_behavior.
+    - Connected Python to MySQL using SQLAlchemy and PyMySQL.
+    - Used Pandas to_sql() to upload the cleaned dataset.
+    - Stored the data in a table named customer.
+    - Verified successful data insertion by retrieving the first five records.
+    - This integration made the cleaned dataset available for further SQL analysis.
 
 ### **5. Data Analysis using SQL**
     SQL queries were executed in MySQL Workbench to answer important business questions and identify customer purchasing patterns.
