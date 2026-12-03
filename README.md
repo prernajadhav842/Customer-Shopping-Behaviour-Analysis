@@ -154,28 +154,28 @@ The dashboard allows users to explore customer behaviour and compare performance
 ### **9. Project Structure**
 
   Customer-Shopping-Behaviour-Analysis/
-  │
   
+  │
   ├── Dataset/  
   │   └── customer_shopping_behavior.csv
-  │
   
+  │
   ├── Python/
   │   └── Customer_Shopping_Behaviour.ipynb
-  │
   
+  │
   ├── SQL/
   │    └── Customer_Analysis.sql
-  │
   
+  │
   ├── PowerBI/
   │   └── Customer_Behaviour_Dashboard.pbix
-  │
   
+  │
   ├── Screenshots/
   │   └── Dashboard.png
-  │
   
+  │
   ├── Reports/
   │   └── Customer_Shopping_Behaviour_Report.pdf
   
