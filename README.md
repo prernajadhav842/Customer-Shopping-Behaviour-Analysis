@@ -7,10 +7,15 @@ The objective is to transform raw customer data into meaningful business insight
 The project follows an end-to-end data analytics workflow using Python, MySQL, and Power BI to support data-driven business decisions.
 
 Tools & Technologies:
+
   Python (Pandas, NumPy, Matplotlib, Seaborn)
+
   MySQL Server & MySQL Workbench
+  
   SQL
+  
   Power BI
+  
   SQLAlchemy & PyMySQL
 
 2. Dataset Summary
